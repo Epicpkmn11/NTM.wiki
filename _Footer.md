@@ -1,0 +1,1 @@
+Need help? Create an [issue](https://github.com/Epicpkmn11/NTM/issues/new) or [discussion](https://github.com/Epicpkmn11/NTM/discussions/new) here on GitHub or join the [DS⁽ⁱ⁾ Mode Hacking Discord server](https://ds-homebrew.com/discord).
