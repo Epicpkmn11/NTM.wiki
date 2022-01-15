@@ -1,4 +1,4 @@
-The titles menu allows you to manage installed titles. On SDNAND *all* titles are shown while on SysNAND the pre-installed system titles are blacklisted to prevent unnecessary risk.
+The titles menu allows you to manage installed titles. On SDNAND *all* titles are shown while on SysNAND the pre-installed system titles are hidden to prevent unnecessary risk.
 
 Upon selecting a title you will have the following options:
 - **Backup**: Creates a backup of the title, TMD, and any save data it may have to `sd:/_nds/ntm/backup`
