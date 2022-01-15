@@ -6,9 +6,9 @@ NTM allows installing titles with the `.nds`, `.dsi`, `.app`, `.ids`, `.srl`, an
    - `banner.sav` => `[rom name].bnr`
    - `title.tmd` => `[rom name].tmd`
 
-Using a legitimate TMD file is required for the title to work without Unlaunch's launcher patches if installing to SysNAND. You can get a TMD from NUS using [this Python script](https://gist.github.com/Epicpkmn11/7cd4923f95fd684f448114b927081b72) or from the ZIP found in the [TMD file preservation](https://gbatemp.net/threads/tmd-files-preservation.471610/) thread on GBAtemp.
+Using a legitimate TMD file is required for the title to work without Unlaunch's launcher patches if installing to SysNAND. You can get a TMD from NUS using [this Python script](https://gist.github.com/Epicpkmn11/7cd4923f95fd684f448114b927081b72) or from the ZIP found in the [TMD files preservation](https://gbatemp.net/threads/tmd-files-preservation.471610/) thread on GBAtemp.
 
-If you get an error that the title is not a DSi rom when installing then you will need to use a [forwarder](https://wiki.ds-homebrew.com/ds-index/forwarders) to create a shortcut to the actual file on the SD card.
+If you get an error that the title is not a DSi rom when installing then you will need to use a [forwarder](https://wiki.ds-homebrew.com/ds-index/forwarders) to create a shortcut to the actual file on the SD card. Please always test your forwarders from TWiLight Menu++ or Unlaunch before installing to SysNAND to ensure the path is correct.
 
 Once you select a title you will have the following options:
 - **Install**: Installs the title to the DSi Menu
