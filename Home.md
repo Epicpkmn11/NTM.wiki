@@ -3,3 +3,5 @@ NAND Title Manager, NTM for short, is an application for the Nintendo DSi that a
 Writing to NAND *always* has a risk, the risk may be extremely low, but it is there and the more you write to it the higher the chance something goes wrong. The DSi is not known for having a high quality NAND so even if everything is functioning correctly there's a chance your NAND could simply die of overuse. People have bricked while doing official system updates, not many but it has happened. I strongly encourage using [hiyaCFW](https://wiki.ds-homebrew.com/hiyacfw/) if you intend to modify your DSi Menu with any degree of frequency.
 
 One way to greatly reduce your risk is to have [Unlaunch installed](https://dsi.cfw.guide). Unlaunch provides protection from most ways the console could normally brick so as long as it's installed you have a much lower chance of any issues requiring a hardmod to recover from. It also allows for homebrew and out of region DSiWare to be used from the DSi Menu as long as its launcher patches are enabled.
+
+To get started, see the [main menu page](main-menu).
