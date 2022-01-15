@@ -16,4 +16,13 @@ Once you select a title you will have the following options:
    - Only available on SDNAND
    - This will make the title not count toward the 1,024 block limit on DSiWare and cause the title to not show up in Data Management
 - **Delete**: Deletes the file from your SD card
-- **Back**: Returns to the file browser 
+- **Back**: Returns to the file browser
+
+## If your title doesn't show up on the DSi Menu
+There are a few reasons your title may not show up on the DSi Menu.
+
+### It's the wrong region and you don't have launcher patches
+If your title is of a different region than your DSi then Unlaunch's launcher patches are required. Please install Unlaunch and ensure Unlaunch's launcher patches are enabled in TWiLight Menu++ settings.
+
+### Invalid title
+If the DSi Menu decides that your title is invalid it will delete it, you can check by looking in the [titles](titles) menu. To prevent the DSi Menu from deleting your title you can mark it is read-only in the titles menu before leaving NTM, however this will not make it show up on the DSi Menu so it will only be usable from Unlaunch.
