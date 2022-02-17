@@ -1,8 +1,8 @@
-> ![warning](https://user-images.githubusercontent.com/41608708/154382908-7da7a137-a5af-4f8b-8141-4b80eb1ed612.png) There is always a risk of **bricking** your DSi when modifying NAND, if you wish to be safe it is strongly recommended to use [TWiLight Menu++](https://wiki.ds-homebrew.com/twilightmenu/installing-dsi) or [hiyaCFW](https://wiki.ds-homebrew.com/hiyacfw/installing).
+> ⚠️ There is always a risk of **bricking** your DSi when modifying NAND, if you wish to be safe it is strongly recommended to use [TWiLight Menu++](https://wiki.ds-homebrew.com/twilightmenu/installing-dsi) or [hiyaCFW](https://wiki.ds-homebrew.com/hiyacfw/installing).
 >
 > NTM able to install DSiWare to both SysNAND and hiyaCFW's SDNAND, when using SDNAND there is no danger of bricking.
 
-> ![warning](https://user-images.githubusercontent.com/41608708/154382831-486d14c0-2b7a-45b8-9cf7-999f209276ef.png) If you do not have Unlaunch installed with launcher patches enabled (no sound or splash screen) you will not be able to install homebrew or DSiWare from other regions.
+> ⚠️ If you do not have Unlaunch installed with launcher patches enabled (no sound or splash screen) you will not be able to install homebrew or DSiWare from other regions.
 
 ## Preparation
 1. Download the [latest release of NTM](https://github.com/Epicpkmn11/NTM/releases/latest/download/NTM.dsi) and copy `NTM.dsi` to your SD card
