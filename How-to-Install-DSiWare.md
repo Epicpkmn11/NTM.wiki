@@ -6,7 +6,7 @@
 
 ## Preparation
 1. Download the [latest release of NTM](https://github.com/Epicpkmn11/NTM/releases/latest/download/NTM.dsi) and copy `NTM.dsi` to your SD card
-1. Download the TMD file for your DSiWare using [this Python script](https://gist.githubusercontent.com/Epicpkmn11/7cd4923f95fd684f448114b927081b72/raw/b9ce5d457386bf620ac59f5041e1115247d27c17/gettmd.py) (right click -> download file) or from the [TMD files preparation](https://gbatemp.net/threads/tmd-files-preservation.471610/) thread on GBAtemp
+1. Download the TMD file for your DSiWare using [this Python script](https://gist.githubusercontent.com/Epicpkmn11/7cd4923f95fd684f448114b927081b72/raw/b9ce5d457386bf620ac59f5041e1115247d27c17/gettmd.py) (right click -> download file) or from the [TMD files preservation](https://gbatemp.net/threads/tmd-files-preservation.471610/) thread on GBAtemp
    - To use the Python script, install [Python 3](https://www.python.org/downloads/) and run `python3 gettmd.py [your DSiWare ROM]`, you may also be able to drag drop the DSiWare ROM onto the Python file
    - If getting from the GBAtemp zip, rename to the TMD to `[ROM name].tmd` (not `.nds.tmd`, the ROM file name but with `.nds` replaced by `.tmd`)
    - This is not required if you have Unlaunch installed with launcher patches enabled or are using hiyaCFW
