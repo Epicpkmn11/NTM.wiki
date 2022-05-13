@@ -1,4 +1,4 @@
-The restore menu allows you to restore backups created from the [titles](titles) menu.
+The restore menu allows you to restore backups created from the [titles](Titles) menu.
 
 Selecting a backup will present the following options:
 - **Restore**: Restores the title to the DSi Menu
