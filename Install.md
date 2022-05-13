@@ -25,4 +25,4 @@ There are a few reasons your title may not show up on the DSi Menu.
 If your title is of a different region than your DSi then Unlaunch's launcher patches are required. Please install Unlaunch and ensure Unlaunch's launcher patches are enabled in TWiLight Menu++ settings. See [dsi.cfw.guide's page](https://dsi.cfw.guide/installing-unlaunch.html) for how to install Unlaunch with its launcher patches enabled.
 
 ### Invalid title
-If the DSi Menu decides that your title is invalid it will delete it. You can check if it was deleted by looking in the [titles](titles) menu. To prevent the DSi Menu from deleting your title you can mark it is read-only in the titles menu before leaving NTM, however this will not make it show up on the DSi Menu so it will only be usable from Unlaunch.
+If the DSi Menu decides that your title is invalid it will delete it. You can check if it was deleted by looking in the [titles](Titles) menu. To prevent the DSi Menu from deleting your title you can mark it is read-only in the titles menu before leaving NTM, however this will not make it show up on the DSi Menu so it will only be usable from Unlaunch.
