@@ -7,7 +7,7 @@ I **strongly** encourage using [hiyaCFW](https://wiki.ds-homebrew.com/hiyacfw/) 
 One way to greatly reduce your risk is to have [Unlaunch installed](https://dsi.cfw.guide). Unlaunch provides protection from most ways the console could normally brick so as long as it's installed you have a much lower chance of any issues requiring a hardmod to recover from. It also allows for homebrew and out of region DSiWare to be used from the DSi Menu as long as its launcher patches are enabled.
 
 | ➡️ For a step by step guide on installing DSiWare, see [how to install DSiWare](How-to-Install-dsiware). |
-| - |
+| :- |
 
 | ➡️ For general information on using NTM, get started with the [main menu page](Main-Menu). |
-| - |
+| :- |
