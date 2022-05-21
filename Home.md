@@ -1,5 +1,3 @@
-$$\sqrt{3x-1}+(1+x)^2$$
-
 NAND Title Manager, NTM for short, is an application for the Nintendo DSi that allows you to manage titles on your NAND. It can manage titles on both [hiyaCFW](https://wiki.ds-homebrew.com/hiyacfw/)'s SDNAND and your actual internal memory, typically called SysNAND. I have tried my best to make it as safe as possible, however when using in SysNAND mode please exercise caution.
 
 Writing to NAND *always* has a risk of **bricking** your console. The risk may be extremely low, but it is there and the more you write to it the higher the chance something goes wrong. The DSi is not known for having a high quality NAND so even if everything is functioning correctly there's a chance your NAND could simply die of overuse. People have bricked while doing official system updates, not many but it has happened.
